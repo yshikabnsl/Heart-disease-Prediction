@@ -10,7 +10,7 @@ function History() {
     setLoading(true);
     setError("");
 
-    fetch("http://localhost:8080/history")
+    fetch("https://heart-disease-java-backend.onrender.com/history")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Failed to load prediction history.");
